@@ -1,7 +1,4 @@
-# Foire Aux Questions
-
-Cette page répertorie des solutions aux questions fréquemment rencontrées sur l'environnement technique d'OpenFisca.  
-N'hésitez pas à l'enrichir de vos expériences ! :slightly_smiling_face: 
+Cette `Foire Aux Questions` répertorie des solutions aux questions fréquemment rencontrées sur l'environnement technique d'OpenFisca. N'hésitez pas à l'enrichir de vos expériences ! :slightly_smiling_face: 
 
 
 > Sous Windows, il est supposé que vous disposez d'un terminal bash (i.e [GitBash](https://gitforwindows.org) ou assimilé).
