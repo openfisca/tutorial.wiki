@@ -12,6 +12,6 @@ Pour plus d'information, nous vous invitons à consulter la [documentation gén�
 
 Ce wiki comprend quelques conseils et astuces pour l'usage de ce dépôt `tutorial`.
 
-## Foire Aux Questions
+## [FR] Foire Aux Questions
 
 Cette [FAQ](./FAQ) répond aux questions fréquemment posées lors des formations à l'usage d'OpenFisca au travers du [tutorial en Python](https://github.com/openfisca/tutorial/tree/master/python).
